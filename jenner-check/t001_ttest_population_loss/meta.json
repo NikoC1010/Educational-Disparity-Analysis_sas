@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ttest_population_loss",
+  "source_file": "TTEST/ttest4.sas",
+  "source_blob_sha": "7b26c202d08006f8e6c053f117fe8e88eb8fdbf5",
+  "source_commit": "71e2bad41098d625e876ae4263af6c17bd2ad1af",
+  "notes": "PROC TTEST comparing population_attrition_rate between surplus/deficit district types. PROC IMPORT of population loss rate(6).xlsx replaced with inline DATALINES carrying all 18 HK districts and columns from the workbook; TTEST/SGPLOT logic unchanged."
+}

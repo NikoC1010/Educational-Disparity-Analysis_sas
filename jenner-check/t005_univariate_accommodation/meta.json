@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_univariate_accommodation",
+  "source_file": "summary statistic/5 number stat.sas",
+  "source_blob_sha": "7fc0b7b773752e6dc817119630031d01428f8cc5",
+  "source_commit": "71e2bad41098d625e876ae4263af6c17bd2ad1af",
+  "notes": "PROC SORT + MERGE of two district-level datasets, then PROC UNIVARIATE five-number-summary/histogram of the enrolment/accommodation difference. Two PROC IMPORT calls (data.xlsx Sheet1/Sheet2) replaced with inline DATALINES for all 21 HK districts from the workbook; SORT/MERGE/UNIVARIATE/SGPLOT logic unchanged."
+}
