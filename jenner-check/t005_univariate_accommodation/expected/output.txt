@@ -1,0 +1,56 @@
+                                                The UNIVARIATE Procedure
+                                                  Variable:  diffvalue
+
+                                                        Moments
+
+N                                 21    Sum Weights                       21
+Mean                      788.190476    Sum Observations        16552.000000
+Std Deviation             927.961078    Variance               861111.761905
+Skewness                    1.573349    Kurtosis                    2.262361
+Uncorrected SS        30268364.000000    Corrected SS          17222235.238095
+Coeff Variation           117.733100    Std Error Mean            202.497709
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      788.190476  Std Deviation     927.961078
+Median    518.000000  Variance       861111.761905
+Mode               .  Range            3685.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      -380.000000
+1%          -380.000000
+5%          -102.000000
+10%            4.000000
+25% Q1       197.000000
+50% Median   518.000000
+75% Q3       909.000000
+90%         2182.000000
+95%         2784.000000
+99%         3305.000000
+100% Max    3305.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+-380.000000        16  1086.000000        14
+-102.000000         4  1121.000000        12
+   4.000000        20  2182.000000         6
+  65.000000        21  2784.000000         3
+ 100.000000        15  3305.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.892343    Pr > |t|    0.0009
+                                    Sign           M       8.5    Pr >= |M|   0.0002
+                                    Signed Rank    S     104.5    Pr >= |S|   <.0001
+

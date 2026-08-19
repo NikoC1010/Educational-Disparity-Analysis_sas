@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_report_accommodation",
+  "source_file": "report/report.sas",
+  "source_blob_sha": "2e172b30da19c14b5e9e5714b1fa2c48c4d145c4",
+  "source_commit": "71e2bad41098d625e876ae4263af6c17bd2ad1af",
+  "notes": "PROC FORMAT (custom missing-value label) + PROC REPORT grouping districts by surplus/deficiency/missing accommodation type. Hardcoded INFILE read of report.dat replaced with inline DATALINES carrying all 21 HK districts, including the one row (Yuen Long) with a genuinely missing S1 value that exercises the MISSDATA format branch; PROC FORMAT/PROC REPORT logic unchanged."
+}

@@ -1,0 +1,28 @@
+                                      2022 Accommodation and Enrolment Information
+
+                                                                                                                                Percentage of Enrolment
+TYPE      District                                  Enrolment  Accommodation  Difference Value of Enrolment with Accommodation            Accommodation
+Deficie   Hong Kong island                               9107          11891                                             -2784             0.7658733496
+          Central & Western                              1667           2140                                              -473             0.7789719626
+          Wan Chai                                       1890           2367                                              -477             0.7984790875
+          Easter                                         3469           4227                                              -758             0.8206766028
+          Southem                                        2071           3157                                             -1086             0.6560025341
+Surplus   Kowloon                                       17956          20138                                             -2182             0.8916476313
+          Sham Shui Po                                   3419           3879                                              -460             0.8814127352
+          Yau Tsim Mong                                  2380           2384                                                -4             0.9983221477
+Deficie   Kowlcon City                                   4960           5869                                              -909             0.8451184188
+Surplus   Wong Tai Sin                                   2865           3062                                              -197             0.9356629654
+          Kwun Tong                                      4332           4944                                              -612             0.8762135922
+          New Territories                               29272          32577                                             -3305             0.8985480554
+          Tsuen Wan                                      2079           1699                                               380              1.223660977
+          Tuen Mun                                       3915           4433                                              -518              0.883149109
+MISSING   Yuen Long                                     32389   MISSING DATA                                      MISSING DATA             MISSING DATA
+Surplus   North                                          3166           3489                                              -323             0.9074233305
+          Tai Po                                         2658           2758                                              -100             0.9637418419
+Deficie   Sha Tin                                        5075           6196                                             -1121             0.8190768238
+          Sai Kung                                       2778           3630                                              -852             0.7652892562
+Surplus   Islands                                        1282           1180                                               102              1.086440678
+Deficie   Kwai Tsing                                     3086           3894                                              -808              0.792501284
+
+                       Surplus means observations with Enrolment/Accommodation percentage > 0.85.
+                    Deficiency means observations with an Enrolment/Accommodation percentage < 0.85.
